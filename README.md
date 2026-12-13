@@ -19,6 +19,8 @@ GitHub generates two source archives automatically. They contain this guide only
 
 ## Getting started
 
-Open FigAMP from the **Fig Audio** plug-in list or start the standalone app. Select an amp and choose **Classic Tone** to load its matching cabinet and settings. To hear the updated Black Panel sound, choose **Black Panel - Classic Clean**. Older sessions saved with Black Panel active retain their original voicing until you choose a factory preset.
+Open FigAMP from the **Fig Audio** plug-in list or start the standalone app. Select an amp and choose **Classic Tone** to load its matching cabinet and settings.
+
+To hear the new tremolo in FigAMP 3.0.6, choose **Black Panel - Classic Clean** and flip the **Tremolo** switch next to Master. Turn **Rate** to set the pulse from 0.5 to 10 Hz. Double-click Rate to return to 4 Hz. Tremolo starts off, so your older sessions and presets keep their sound.
 
 [Installation help and support](https://figproaudio.com/support.html)
