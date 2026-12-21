@@ -21,6 +21,14 @@ GitHub generates two source archives automatically. They contain this guide only
 
 Open FigAMP from the **Fig Audio** plug-in list or start the standalone app. Select an amp and choose **Classic Tone** to load its matching cabinet and settings.
 
-To hear the new tremolo in FigAMP 3.0.6, choose **Black Panel - Classic Clean** and flip the **Tremolo** switch next to Master. Turn **Rate** to set the pulse from 0.5 to 10 Hz. Double-click Rate to return to 4 Hz. Tremolo starts off, so your older sessions and presets keep their sound.
+## Black Panel Vibroverb in 3.5.0
+
+Choose **Black Panel** and click **Classic Tone**. Turn off Delay and the Post FX reverb so you can hear the amp’s spring on its own.
+
+1. Turn **Reverb** to **4.3**. Play a chord and mute the strings to hear the spring decay.
+2. Switch on **Tremolo**. Set **Speed** to **4.2 Hz** and **Intensity** to **6.5**. Listen for the pulse in the reverb tail.
+3. Flip **FET** next to Bright for more drive before the first tube. In Dual Amp, the FET input feeds both rigs.
+
+[Compare all four sounds](https://figproaudio.com/#new35) · [First session guide](https://figproaudio.com/guides/getting-started-with-figamp/#vibroverb)
 
 [Installation help and support](https://figproaudio.com/support.html)
