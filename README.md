@@ -17,6 +17,16 @@ The Mac installer is signed and notarized. **The Windows installer is unsigned.*
 
 GitHub generates two source archives automatically. They contain this guide only. The installers are the `.pkg` and `.exe` files.
 
+## Rust in the Machine
+
+Three new guitar sounds bring FigAMP to **103 factory presets**. Open the preset drawer and select **Rust in the Machine**.
+
+- **Rust Machine Rhythm** uses Liquid 100, the Brit 73 preamp and a British 60W 4×12 cabinet.
+- **Rust Machine Bends** pairs Black Panel with overdrive, a slow phaser and stereo shift.
+- **Rust Machine Original** uses the original Liquid 100 voicing and the recording’s single-mic cabinet capture. The capture is built in.
+
+For the original gain settings, unlock the sections and check **Match song levels** before each selection. Start with a low monitor level. Bends adds 7.1 dB of input gain. Normal browsing keeps your input and output settings.
+
 ## Getting started
 
 Open FigAMP from the **Fig Audio** plug-in list or start the standalone app. Select an amp and choose **Classic Tone** to load its matching cabinet and settings.
