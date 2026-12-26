@@ -17,9 +17,25 @@ The Mac installer is signed and notarized. **The Windows installer is unsigned.*
 
 GitHub generates two source archives automatically. They contain this guide only. The installers are the `.pkg` and `.exe` files.
 
+## New in FigAMP 3.5.2
+
+### Record a rhythm and play lead
+
+1. Open **Practice**. Leave **Keep amp** selected and press **Record**.
+2. Play one or two bars and press **Stop** on the next downbeat. Press **Play loop** when you’re ready. **Stop & loop** starts playback immediately. You can record up to 30 seconds.
+3. Choose another amp beside **Live guitar**. The rhythm keeps its original sound. Use **Lead mix** or set the two levels independently.
+
+In the standalone app, **Space** stops the take and a second press plays it. **Restart** returns to the beginning. **Minimize** keeps playback running. Click **Practice** again to exit. **Stop** and **Save WAV** keep the dry take before you quit.
+
+### Amp levels
+
+**Matched Rig** loads the calibrated starting level and cabinet for each of the eight amps. **Head Only** keeps your settings. Use **Gain** to drive the preamp and **Master** to adjust the power stage. Existing sessions and user presets retain their original response. Choose a factory preset or Matched Rig to hear the new curves.
+
+[Try a one-bar loop](https://figproaudio.com/guides/getting-started-with-figamp/#practice) · [Installation help](https://figproaudio.com/support.html)
+
 ## Rust in the Machine
 
-Three new guitar sounds bring FigAMP to **103 factory presets**. Open the preset drawer and select **Rust in the Machine**.
+FigAMP’s **103 factory presets** include three sounds from the song. Open the preset drawer and select **Rust in the Machine**.
 
 - **Rust Machine Rhythm** uses Liquid 100, the Brit 73 preamp and a British 60W 4×12 cabinet.
 - **Rust Machine Bends** pairs Black Panel with overdrive, a slow phaser and stereo shift.
