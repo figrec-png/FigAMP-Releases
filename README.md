@@ -10,14 +10,16 @@ Quit your DAW before installing. Under **Assets** on the release page, choose th
 
 | System | File ending | Includes |
 | --- | --- | --- |
-| macOS, Apple silicon and Intel | `-Mac.pkg` | Audio Unit, VST3 and standalone app |
+| macOS, Apple silicon and Intel | `-Mac.pkg` | Audio Unit, VST®3 and standalone app |
 | Windows x64 | `-Windows-Setup.exe` | VST3 and standalone app |
 
 The Mac installer is signed and notarized. **The Windows installer is unsigned.** Windows may show a SmartScreen warning. The release notes include SHA-256 checksums for both downloads.
 
 GitHub generates two source archives automatically. They contain this guide only. The installers are the `.pkg` and `.exe` files.
 
-## New in FigAMP 3.5.2
+## FigAMP 3.5.3
+
+Find the plugin under **Fig Pro Audio**. The Singer badge now says **Smooth Singer** with **FIGAMP** beneath. Your settings and projects from 3.5.2 still load.
 
 ### Record a rhythm and play lead
 
@@ -45,9 +47,9 @@ For the original gain settings, unlock the sections and check **Match song level
 
 ## Getting started
 
-Open FigAMP from the **Fig Audio** plug-in list or start the standalone app. Select an amp and choose **Classic Tone** to load its matching cabinet and settings.
+Open FigAMP from the **Fig Pro Audio** plug-in list or start the standalone app. Select an amp and choose **Classic Tone** to load its matching cabinet and settings.
 
-## Black Panel Vibroverb in 3.5.0
+## Black Panel spring reverb and tremolo
 
 Choose **Black Panel** and click **Classic Tone**. Turn off Delay and the Post FX reverb so you can hear the amp’s spring on its own.
 
@@ -58,3 +60,7 @@ Choose **Black Panel** and click **Classic Tone**. Turn off Delay and the Post F
 [Compare all four sounds](https://figproaudio.com/#new35) · [First session guide](https://figproaudio.com/guides/getting-started-with-figamp/#vibroverb)
 
 [Installation help and support](https://figproaudio.com/support.html)
+
+A paid license covers two of your own computers. [Read the license terms](https://figproaudio.com/terms.html#license).
+
+VST is a registered trademark of Steinberg Media Technologies GmbH.
