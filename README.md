@@ -17,9 +17,11 @@ The Mac installer is signed and notarized. **The Windows installer is unsigned.*
 
 GitHub generates two source archives automatically. They contain this guide only. The installers are the `.pkg` and `.exe` files.
 
-## FigAMP 3.5.3
+## FigAMP 3.5.4
 
-Find the plugin under **Fig Pro Audio**. The Singer badge now says **Smooth Singer** with **FIGAMP** beneath. Your settings and projects from 3.5.2 still load.
+FigAMP now reports the saved **On** or **Off** position to your DAW when you reopen a session, even if automation sent a value between the two positions.
+
+This update uses JUCE 9.0.7. The eight amp models, 103 factory presets and plugin IDs are unchanged from 3.5.3. Install over your current version and look for **FigAMP** under **Fig Pro Audio**. Your existing license still works.
 
 ### Record a rhythm and play lead
 
@@ -31,7 +33,7 @@ In the standalone app, **Space** stops the take and a second press plays it. **R
 
 ### Amp levels
 
-**Matched Rig** loads the calibrated starting level and cabinet for each of the eight amps. **Head Only** keeps your settings. Use **Gain** to drive the preamp and **Master** to adjust the power stage. Existing sessions and user presets retain their original response. Choose a factory preset or Matched Rig to hear the new curves.
+**Matched Rig** loads the calibrated starting level and cabinet for each of the eight amps. **Head Only** keeps your settings. Use **Gain** to drive the preamp and **Master** to adjust the power stage. Existing sessions and user presets retain their original response. Choose a factory preset or Matched Rig to start from a calibrated level.
 
 [Try a one-bar loop](https://figproaudio.com/guides/getting-started-with-figamp/#practice) · [Installation help](https://figproaudio.com/support.html)
 
